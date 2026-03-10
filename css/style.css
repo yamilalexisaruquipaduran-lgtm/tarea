@@ -1,0 +1,116 @@
+body{
+background-color:#000000;
+}
+.padre{
+    background-color: yellow;
+    padding:30px;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:repeat(8,1fr);
+    grid-template-areas:"cj1 cj1 cj1"
+                        "cj2 cj3 cj4"
+                        "cj5 cj5 cj6"
+                        "cj5 cj5 cj7"
+                        "cj5 cj5 cj8"
+                        "cj9 cj10 cj12"
+                        "cj9 cj11 cj12";
+}
+.cj1{
+  background-color:#00FF00;
+  grid-area:cj1;
+}
+.cj2{
+background-color:#00FF00;
+  grid-area:cj2;
+}
+.cj3{
+background-color:#00FF00;
+  grid-area:cj3;
+}
+.cj4{
+background-color:#00FF00;
+  grid-area:cj4;
+}
+.cj5{
+background-color:#00FF00;
+  grid-area:cj5;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns:repeat(12,1fr);
+    grid-template-rows:repeat(18,1fr);
+}
+.cj6{
+background-color:#00FF00;
+  grid-area:cj6;
+}
+.cj7{
+background-color:#00FF00;
+  grid-area:cj7;
+}
+.cj8{
+background-color:#00FF00;
+  grid-area:cj8;
+}
+.cj9{
+background-color:#00FF00;
+  grid-area:cj9;
+}
+.cj10{
+background-color:#00FF00;
+  grid-area:cj10;
+}
+.cj11{
+background-color:#00FF00;
+  grid-area:cj11;
+}
+.cj12{
+  background-color:#00FF00;
+  grid-area:cj12;
+}
+.ore1{
+  border-radius: 50%;
+  background-color:brown;
+  grid-column:7/8;
+  grid-row:3/6;
+}
+.ore2{
+  border-radius: 50%;
+  background-color:brown;
+  grid-column:5/6;
+  grid-row:3/6;
+}
+.hj1{
+  border-radius: 50%;
+  background-color:blue;
+  grid-column:5/8;
+  grid-row:5/10;
+  display: grid;
+  grid-gap: 5px;
+  grid-template-columns:repeat(10,1fr);
+  grid-template-rows:repeat(10,1fr);
+}
+.hj2{
+  border-radius: 50%;
+  background-color:blue;
+  grid-column:4/9;
+  grid-row:9/17;
+}
+.ros0{
+  border-radius: 50%;
+  background-color:brown;
+  grid-column:4/8;
+  grid-row:6/9;
+}
+.ros1{
+  border-radius: 50%;
+  background-color:brown;
+  grid-column:3/5;
+  grid-row:4/6;
+}
+.ros2{
+  border-radius: 50%;
+  background-color:brown;
+  grid-column:7/9;
+  grid-row:4/6;
+}
